@@ -1,5 +1,5 @@
 #!/usr/bin/env sh
-# Amazon Scraper - Products, Best Sellers & Price Tracker: run the Actor, wait for it (up to 300 s) and print the dataset items as JSON.
+# Amazon Scraper - Amazon Product Scraper & Price Tracker: run the Actor, wait for it (up to 300 s) and print the dataset items as JSON.
 # Store page: https://apify.com/tidytools/amazon-product-scraper
 # Usage: export APIFY_TOKEN=your_token && sh curl.sh
 # maxTotalChargeUsd is a cost cap: the run stops charging at this amount.

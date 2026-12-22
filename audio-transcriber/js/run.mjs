@@ -1,4 +1,4 @@
-// Audio Transcription - Speech to Text, Audio to Text, Whisper: run the Actor on Apify and print the results.
+// Audio Transcription - Video to Text, Audio to Text, Whisper: run the Actor on Apify and print the results.
 // Store page: https://apify.com/tidytools/audio-transcriber
 // Setup: npm install apify-client
 //        export APIFY_TOKEN=your_token   (Apify Console > Settings > API & Integrations)
@@ -15,6 +15,7 @@ const input = {
     ],
     "maxEpisodesPerFeed": 1,
     "contentPackSubtitleLanguages": [],
+    "speakerQuality": "standard",
     "subtitleLanguages": []
 };
 

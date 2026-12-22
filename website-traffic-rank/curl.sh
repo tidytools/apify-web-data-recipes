@@ -15,7 +15,7 @@ curl -sS -X POST "https://api.apify.com/v2/acts/tidytools~website-traffic-rank/r
     "notion.so",
     "shopify.com",
     "bbc.co.uk",
-    "tools.yukai.uk"
+    "python.org"
   ],
   "countries": [
     "us",

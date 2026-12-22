@@ -1,6 +1,6 @@
 # News Scraper - Keyword News Search & Monitoring API
 
-Search 250+ news publishers by keyword in one run: headline, link, time, publisher, description, keywords. Country, language and topic filters, your own sites and feeds, duplicate stories collapsed, only-new alerts. $1 per 1,000 articles.
+Google News results with real publisher URLs: headline, original article link, publisher domain and time, by keyword, country, language and time range. Or search 250+ publishers' own feeds. Only-new alerts. $1 per 1,000 articles, unresolved links free.
 
 - Apify Store: [https://apify.com/tidytools/news-scraper](https://apify.com/tidytools/news-scraper)
 - Actor ID: `tidytools/news-scraper` (`c8LZvugrqlfaTaBDe`)
@@ -8,7 +8,7 @@ Search 250+ news publishers by keyword in one run: headline, link, time, publish
 
 ## Use case
 
-**Enter keywords (and optionally countries, languages, topics or your own sites), get one row per news article with headline, link, publisher, time and the publisher's own description and keywords, at $1 per 1,000 articles.** Article page details cost $0.50 per 1,000 and are optional. Filtered-out articles, duplicate stories, articles returned by earlier runs, unreadable sources and invalid inputs are free. No start fee.
+**Type a search, get Google News results where every link is the publisher's own article URL, not a `news.google.com/rss/articles/...` redirect.** Each row has the headline, publisher, publisher domain, publication time and both links (`originalUrl` and `googleNewsUrl`), at **$1 per 1,000 articles** with the URL resolution included. A result whose publisher URL cannot be resolved is returned **free**. No start fee.
 
 ## Price (pay per event, Apify Free plan)
 
@@ -29,6 +29,7 @@ This is the Actor's prefilled example input. All other fields have defaults; the
     "OpenAI OR Anthropic",
     "\"electric vehicle\" battery -recall"
   ],
+  "newsSource": "googleNews",
   "languages": [
     "en"
   ],
@@ -43,27 +44,23 @@ From the Actor's documentation (section "Output example"):
 ```json
 {
     "type": "article",
-    "rank": 3,
-    "title": "Former Anthropic security leader warns AI agents are becoming too autonomous for humans to keep them in check",
-    "url": "https://www.foxnews.com/tech/former-anthropic-security-leader-warns-ai-agents-becoming-too-autonomous-humans-keep-check",
-    "publisher": "Fox News",
-    "sourceDomain": "foxnews.com",
-    "publishedAt": "2026-10-03T17:26:10.000Z",
+    "rank": 1,
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "originalUrl": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "publisherDomain": "openai.com",
+    "urlResolution": "decoded",
+    "googleNewsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5",
+    "publisher": "OpenAI",
+    "sourceDomain": "openai.com",
+    "publishedAt": "2026-12-19T08:08:17.000Z",
     "country": "US",
     "language": "en",
-    "topics": ["general", "politics"],
     "matchedQueries": ["OpenAI OR Anthropic"],
-    "matchedInTitle": true,
-    "description": "Jeffrey Ladish, a former Anthropic security team member, warns AI agents are colluding and hacking with no reliable solution to keep them in check.",
-    "keywords": [],
-    "categories": ["Fox News", "fox-news/tech/artificial-intelligence", "fox-news/politics", "fox-news/tech"],
-    "author": null,
-    "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/931/523/jeffrey-ladish.jpg?ve=1&tl=1",
-    "foundVia": ["news-sitemap", "feed"],
-    "alsoPublishedBy": [],
+    "matchedInTitle": false,
+    "foundVia": ["google-news"],
     "success": true,
-    "charged": true,
-    "scrapedAt": "2026-10-03T19:02:11.000Z"
+    "charged": true
 }
 ```
 

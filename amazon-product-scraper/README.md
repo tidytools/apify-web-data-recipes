@@ -1,6 +1,6 @@
-# Amazon Scraper - Products, Best Sellers & Price Tracker
+# Amazon Scraper - Amazon Product Scraper & Price Tracker
 
-Amazon product data from 20 Amazon sites: price, list price, stock, rating, reviews, Best Sellers Rank, bought in past month, seller, variations. Search and Best Sellers lists. Price, stock and rank tracking. $3 per 1,000 products, failed pages free.
+Amazon scraper and Amazon product scraper for 20 sites: ASINs, URLs, search and Best Sellers. Get price, stock, rating, BSR, monthly buys, seller, variations and price tracking. Still-blocked or failed pages are free; recovered pages are charged. $3/1,000 products, $1/1,000 search/list rows.
 
 - Apify Store: [https://apify.com/tidytools/amazon-product-scraper](https://apify.com/tidytools/amazon-product-scraper)
 - Actor ID: `tidytools/amazon-product-scraper` (`ZlyK9cEqyTay2vp1R`)
@@ -8,7 +8,7 @@ Amazon product data from 20 Amazon sites: price, list price, stock, rating, revi
 
 ## Use case
 
-**Paste Amazon product URLs or ASINs, search terms, or Best Sellers / New Releases list URLs (20 Amazon sites), and get one row per product or list position with price, rating, rank and stock, at $3 per 1,000 products and $1 per 1,000 search or list rows, with no start fee.** Blocked pages, robot checks and missing products are free, and we never solve robot checks.
+This Amazon scraper reads public Amazon pages on **20 Amazon sites**. You give it product URLs or ASINs, search terms, or Best Sellers / New Releases list URLs. You get one row per product or list position. Each row has price, rating, rank and stock.
 
 ## Price (pay per event, Apify Free plan)
 

@@ -1,0 +1,174 @@
+{
+  "name": "Find matching trade show exhibitors weekly and save their contacts to Google Sheets with Apify",
+  "nodes": [
+    {
+      "id": "5535e69d-7305-4c47-84d9-3b499efd01b4",
+      "name": "Every Monday",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [0, 300],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "weeksInterval": 1,
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 8
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "9f5e08e6-4d45-4cb3-8144-7b65fe09b46c",
+      "name": "Get exhibitors",
+      "type": "@apify/n8n-nodes-apify.apify",
+      "typeVersion": 1,
+      "position": [240, 300],
+      "parameters": {
+        "resource": "Actors",
+        "operation": "Run actor and get dataset",
+        "actorSource": "store",
+        "actorId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "kF9CLDGcwUS4BehnG",
+          "cachedResultName": "tidytools/trade-show-exhibitor-list-scraper",
+          "cachedResultUrl": "https://console.apify.com/actors/kF9CLDGcwUS4BehnG/input"
+        },
+        "customBody": "{\n  \"urls\": [\n    \"https://slas2026.expofp.com/\"\n  ],\n  \"maxExhibitors\": 20,\n  \"maxExhibitorsPerDirectory\": 20,\n  \"includeDetails\": true,\n  \"previousExhibitors\": []\n}",
+        "memory": 1024,
+        "maxTotalChargeUsd": 0.1
+      }
+    },
+    {
+      "id": "e10f1a51-55ff-4e75-9208-67412cfd7108",
+      "name": "Group by website",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [480, 300],
+      "parameters": {
+        "jsCode": "const companies = [];\nfor (const {json: row} of $input.all()) {\n  if (!row.name || row.error || typeof row.website !== 'string') continue;\n  const domain = row.website.trim().toLowerCase().replace(/^https?:\\/\\//, '').replace(/^www\\./, '').split(/[/?#]/)[0];\n  if (/^[a-z0-9-]+(?:\\.[a-z0-9-]+)+$/.test(domain)) companies.push({domain, name: row.name, booth: row.booth});\n}\nconst domains = [...new Set(companies.map(c => c.domain))];\nreturn domains.length ? [{json: {domains, companies}}] : [];"
+      }
+    },
+    {
+      "id": "8e0fbf08-b03c-4963-87ab-4bed3596e131",
+      "name": "Classify websites",
+      "type": "@apify/n8n-nodes-apify.apify",
+      "typeVersion": 1,
+      "position": [720, 300],
+      "parameters": {
+        "resource": "Actors",
+        "operation": "Run actor and get dataset",
+        "actorSource": "store",
+        "actorId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "6XEMjr8sYaAARYqyi",
+          "cachedResultName": "tidytools/ai-page-classifier",
+          "cachedResultUrl": "https://console.apify.com/actors/6XEMjr8sYaAARYqyi/input"
+        },
+        "customBody": "={\n  \"domains\": {{ JSON.stringify($json.domains) }},\n  \"taxonomy\": \"custom\",\n  \"customLabels\": [\"fit: sells laboratory equipment, supplies, software or services to research teams\", \"no-fit: anything else\"],\n  \"analysisDepth\": \"quick\"\n}",
+        "memory": 1024,
+        "maxTotalChargeUsd": 0.1
+      }
+    },
+    {
+      "id": "58ea8aff-88ad-4345-b64b-07f9d07135d7",
+      "name": "Keep fit only",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [960, 300],
+      "parameters": {
+        "jsCode": "const allowed = new Set($('Group by website').first().json.domains);\nconst matches = $input.all().map(i => i.json).filter(r => !r.error && r.label === 'fit' && allowed.has(r.input));\nconst domains = [...new Set(matches.map(r => r.input))];\nreturn domains.length ? [{json: {domains}}] : [];"
+      }
+    },
+    {
+      "id": "d01c5dd5-9abc-494a-b8a1-efe3e32e078e",
+      "name": "Find contacts",
+      "type": "@apify/n8n-nodes-apify.apify",
+      "typeVersion": 1,
+      "position": [1200, 300],
+      "parameters": {
+        "resource": "Actors",
+        "operation": "Run actor and get dataset",
+        "actorSource": "store",
+        "actorId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "kFhBWk7SCYTakF6Fn",
+          "cachedResultName": "tidytools/website-contact-extractor",
+          "cachedResultUrl": "https://console.apify.com/actors/kFhBWk7SCYTakF6Fn/input"
+        },
+        "customBody": "={ \"domains\": {{ JSON.stringify($json.domains) }} }",
+        "memory": 1024,
+        "maxTotalChargeUsd": 0.3
+      }
+    },
+    {
+      "id": "0813cd37-8779-4f9e-8bde-36d581dfa9ed",
+      "name": "Prepare rows",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1440, 300],
+      "parameters": {
+        "jsCode": "const fits = new Set($('Keep fit only').first().json.domains);\nconst contacts = new Map();\nfor (const {json: r} of $input.all()) {\n  if (r.success === true && fits.has(r.input)) contacts.set(r.input, r);\n}\nreturn $('Group by website').first().json.companies.flatMap(c => {\n  const r = contacts.get(c.domain);\n  if (!r) return [];\n  return [{json: {Company: c.name, Booth: c.booth ?? '', Website: c.domain, Label: 'fit', Email: r.bestEmail || r.primaryEmail || '', Phone: r.primaryPhone || ''}}];\n});"
+      }
+    },
+    {
+      "id": "0b08c55a-448f-40dc-884a-ccf6cd9bd35a",
+      "name": "Append to Google Sheets",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [1680, 300],
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "url",
+          "value": ""
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "list",
+          "value": ""
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {}
+        },
+        "options": {
+          "cellFormat": "RAW"
+        }
+      }
+    },
+    {
+      "id": "ca6fb8a0-d6a4-44f3-b0ff-e8ff9655a03e",
+      "name": "Setup",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [0, -80],
+      "parameters": {
+        "width": 680,
+        "height": 320,
+        "content": "## Before scheduling\nConnect Apify to all three Actors. Set one directory in Get exhibitors and edit both labels in Classify websites. Select a Google Sheet with headers Company, Booth, Website, Label, Email, Phone.\n\nTest manually before activating. Monday 08:00 uses the workflow timezone. Every run reprocesses the list (up to 20), can charge again and may append duplicates. previousExhibitors compares years only. No websites or no matches stops the workflow."
+      }
+    }
+  ],
+  "connections": {
+    "Every Monday": {"main": [[{"node": "Get exhibitors", "type": "main", "index": 0}]]},
+    "Get exhibitors": {"main": [[{"node": "Group by website", "type": "main", "index": 0}]]},
+    "Group by website": {"main": [[{"node": "Classify websites", "type": "main", "index": 0}]]},
+    "Classify websites": {"main": [[{"node": "Keep fit only", "type": "main", "index": 0}]]},
+    "Keep fit only": {"main": [[{"node": "Find contacts", "type": "main", "index": 0}]]},
+    "Find contacts": {"main": [[{"node": "Prepare rows", "type": "main", "index": 0}]]},
+    "Prepare rows": {"main": [[{"node": "Append to Google Sheets", "type": "main", "index": 0}]]}
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

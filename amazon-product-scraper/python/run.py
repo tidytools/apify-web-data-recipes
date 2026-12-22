@@ -1,4 +1,4 @@
-"""Amazon Scraper - Products, Best Sellers & Price Tracker: run the Actor on Apify and print the results.
+"""Amazon Scraper - Amazon Product Scraper & Price Tracker: run the Actor on Apify and print the results.
 
 Store page: https://apify.com/tidytools/amazon-product-scraper
 Setup:      pip install apify-client

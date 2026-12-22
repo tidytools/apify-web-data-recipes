@@ -1,4 +1,4 @@
-# Real Estate Listing Extractor - Price, Beds, Area & Agent
+# Real Estate Scraper - Listing Price, Beds, Area & Agent
 
 Extract price, beds, area, address and agent from public real estate listing URLs or agency list pages. One row per property; one event per successful page.
 
@@ -8,7 +8,7 @@ Extract price, beds, area, address and agent from public real estate listing URL
 
 ## Use case
 
-Extract public estate agency listings into **one Dataset row per property**. Paste a single property URL or an agency list page; no platform-specific search or login is needed. The prefilled [Churcher Estates listing page](https://churcherestates.co.uk/listings/) is a public independent-agent example, not a guarantee of future access.
+Extract public estate agency listings into **one Dataset row per property**. Paste a single property URL or an agency list page; no platform-specific search or login is needed. It reads the URLs you give it and does not run searches on listing portals for you. The prefilled [Churcher Estates listing page](https://churcherestates.co.uk/listings/) is a public independent-agent example, not a guarantee of future access.
 
 ## Price (pay per event, Apify Free plan)
 

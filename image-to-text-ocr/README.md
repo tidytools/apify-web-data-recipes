@@ -8,7 +8,14 @@ Bulk image OCR and photo to text for receipts, screenshots and document photos. 
 
 ## Use case
 
-Choose **Receipt / invoice fields** (`"mode":"receipt_fields"`) for an image of a receipt or invoice. The dataset row keeps the full OCR `text` and adds `receipt: {vendor, date, total, currency, review}`. For example, an image transcribed as `Vendor: ACME SUPPLIES\nInvoice Date: 2026-10-18\nTotal: USD 105.00` yields `{"vendor":"ACME SUPPLIES","date":"2026-10-18","total":105,"currency":"USD","review":false}`. Only explicit labels are used; an unlabeled shop name is not guessed, and `Subtotal`, `Tax` and `Invoice No` are not extracted as the total or vendor. Taiwan invoices: `發票日期`/`日期` (Gregorian dates such as `2024-07-16`, `2024/7/16` or `2024年7月16日`) and `總計`/`應付總額` are read, with `新臺幣`, `NT$` or `TWD` as currency `TWD`; for example `發票日期：2024-07-16\n總計：NT$945` yields `"date":"2024-07-16","total":945,"currency":"TWD"`. `小計`, `營業稅`/`稅額` and `發票號碼` are never the total; ROC-year dates (`113/07/16`), a bare `$` or `元` and two different totals give `null` or `review:true`. Brazilian receipts (NFC-e, nota fiscal): `Data de emissão`/`Emissão` and `Valor a Pagar`/`Valor total` are read, with `R$` or `BRL` as currency `BRL`; when both totals are printed, `Valor a Pagar` (after discounts) is the total, so `Data de emissão: 28/10/2026\nValor total R$ 138,74\nValor a Pagar R$ 130,74` yields `"date":"2026-10-28","total":130.74,"currency":"BRL"`. Spanish receipts and facturas: `Fecha`/`Fecha de emisión` and `Total`/`Importe total`, with `€` or `EUR`; `Fecha: 28/10/2026\nTotal: 24,50 €` yields `"date":"2026-10-28","total":24.5,"currency":"EUR"`. Day-first dates (`28/10/2026`) and decimal commas (`130,74`, `1.234,56`) are read only next to these Brazilian and Spanish labels. `Valor total dos tributos`, `Desconto`, `IVA`, `Subtotal`, due dates and a bare `$` (never taken as reais) are not used; two different amounts with the same label rank give `review:true`. Missing or ambiguous values are `null`, with `review:true` when the date, total or currency needs checking. Even `review:false` is not an accuracy guarantee: check fields against the source image before accounting use.
+Give it images and get their text back:
+
+- 🖥️ **Screenshots to text**: terminal output, app screens, web pages, chats
+- 🧾 **Receipts, invoices and photos of documents**: line items and totals, in reading order
+- 📦 **Bulk OCR**: a whole list of image links in one run, several at a time; every row says which image it belongs to, and one bad link never stops the rest
+- 🪧 **Signs and labels** in photos
+- 🌏 **Many languages and scripts**: English, German, Dutch..., Chinese, Japanese, Korean; the text stays in its original language (nothing is translated)
+- 📊 **Tables**: kept as Markdown tables in *Markdown* mode, or as one line per row in *Plain text* mode
 
 ## Price (pay per event, Apify Free plan)
 

@@ -15,7 +15,6 @@ AI alt text generator: it finds the **images on your web pages, or across your w
 | Event | Price per 1,000 |
 |---|---|
 | Described image | $6.00 |
-| Described image with SEO fields | $8.00 |
 
 Paid plans get the same or lower prices. See the Store page for what is and is not charged.
 

@@ -14,7 +14,7 @@ from apify_client import ApifyClient
 ACTOR_ID = "tidytools/domain-overview"
 MAX_TOTAL_CHARGE_USD = Decimal("1.00")  # cost cap: the run stops charging at this amount
 
-RUN_INPUT = {'domains': ['stripe.com', 'figma.com', 'apify.com', 'bbc.co.uk', 'tools.yukai.uk']}
+RUN_INPUT = {'domains': ['stripe.com', 'figma.com', 'apify.com', 'bbc.co.uk', 'python.org']}
 
 
 def main():

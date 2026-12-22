@@ -1,6 +1,6 @@
 # Schema Markup Validator - JSON-LD Structured Data Checker
 
-Validate JSON-LD and Microdata schema markup on a URL list, a sitemap or a whole site against Google rich result rules (Product, FAQ, Recipe, Event, Job...), plus Open Graph. $2 per 1,000 pages.
+Check Product JSON-LD for missing required fields with this bulk schema markup validator. Enter page URLs, a sitemap or a site to crawl. Get per-page issue codes for Google rich result checks, including Product, FAQ, Recipe and Event. Also checks Microdata and Open Graph. $2 per 1,000 pages.
 
 - Apify Store: [https://apify.com/tidytools/structured-data-validator](https://apify.com/tidytools/structured-data-validator)
 - Actor ID: `tidytools/structured-data-validator` (`H8eTuBhWOXKumBSIs`)

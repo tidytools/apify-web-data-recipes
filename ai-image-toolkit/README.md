@@ -8,14 +8,13 @@ Remove image backgrounds in bulk with AI (hair and fur kept): transparent PNG/We
 
 ## Use case
 
-**Paste image URLs, get back a download link for every result: background removed (transparent PNG/WebP or any color), resized, converted to WebP/AVIF/JPEG, or compressed. Background removal costs $0.005 per image, resize/convert/compress $0.002 per image (Free plan, no start fee). Failed images are free.**
+**Paste image URLs, get back a download link for every result: background removed (transparent PNG/WebP or any color), resized, converted to WebP/AVIF/JPEG, or compressed. Every operation, background removal included, costs $0.002 per image (Free plan, no start fee). Failed images are free.**
 
 ## Price (pay per event, Apify Free plan)
 
 | Event | Price per 1,000 |
 |---|---|
-| Background removed | $5.00 |
-| Image resized, converted or compressed | $2.00 |
+| Image processed | $2.00 |
 
 Paid plans get the same or lower prices. See the Store page for what is and is not charged.
 

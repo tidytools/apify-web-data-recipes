@@ -14,7 +14,7 @@ from apify_client import ApifyClient
 ACTOR_ID = "tidytools/website-traffic-rank"
 MAX_TOTAL_CHARGE_USD = Decimal("1.00")  # cost cap: the run stops charging at this amount
 
-RUN_INPUT = {   'domains': ['apify.com', 'notion.so', 'shopify.com', 'bbc.co.uk', 'tools.yukai.uk'],
+RUN_INPUT = {   'domains': ['apify.com', 'notion.so', 'shopify.com', 'bbc.co.uk', 'python.org'],
     'countries': ['us', 'gb']}
 
 

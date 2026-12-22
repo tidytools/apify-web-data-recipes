@@ -11,7 +11,7 @@ Firmographics from each company's own website: industry, business model, stated 
 Turn company domains, names or a Google Maps lead dataset into website-sourced firmographics and contacts. For example, `stripe.com` becomes one row with industry, business model, a company-size band when stated on its website, contact details and tech stack. Data comes from each company's own website, not LinkedIn headcounts or revenue estimates:
 
 - 🏢 **Name** and a **one-line description** of what the company does, written by AI from the website text
-- 🏷️ **Industry** (31 categories, e.g. `software-saas`, `restaurants-food-service`, `legal-services`) and **business model** (`B2B`, `B2C`, `B2B2C`, `nonprofit`, `government`), with a confidence and a short reason
+- 🏷️ **Industry** (31 categories, e.g. `software-saas`, `restaurants-food-service`, `legal-services`) and **business model** (`B2B`, `B2C`, `B2B2C`, `nonprofit`, `government`), with a confidence and a short reason. A public body (`government-public-sector`) always has business model `government`
 - 👥 **Company size** (employee band such as `11-50` or `1001-5000`) when the company states it: its own schema.org `numberOfEmployees`, or a team size written on the website; otherwise empty, never guessed
 - 📧 **Emails, phone numbers and social profiles** (Facebook, X, LinkedIn, Instagram, YouTube, TikTok and more; company pages only, a person's LinkedIn profile is not returned), with obfuscated and Cloudflare-protected emails decoded and junk filtered out
 - 📍 **Postal address and logo** from the site's schema.org data

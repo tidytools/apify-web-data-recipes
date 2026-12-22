@@ -1,6 +1,6 @@
 # B2B Leads by City - Dentist, Lawyer & HVAC Contact Lists
 
-Prebuilt public business contacts by US or Canadian city. Search a niche and city, receive source links and refresh dates; optional live contact extraction. Charged per contact row.
+Public business contacts by keyword and location. Search any business type in a city; each company website is checked live for a public phone or role email, with source page and date. Charged per contact row.
 
 - Apify Store: [https://apify.com/tidytools/b2b-lead-lists](https://apify.com/tidytools/b2b-lead-lists)
 - Actor ID: `tidytools/b2b-lead-lists` (`v3wb5CY0PgzZPWKWE`)

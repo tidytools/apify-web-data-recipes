@@ -1,6 +1,6 @@
 # AI Translator - Bulk Translate Text, JSON, Subtitles & Pages
 
-Translate texts, JSON and datasets, SRT/VTT subtitles and web pages into many languages at once. Glossary, tone, Markdown kept. A Google Translate / DeepL alternative, no API key. $1.50/1M chars.
+Bulk web page translation from a list of URLs. Translate product pages into English or other supported languages and keep the source URL and translated Markdown in each result. Also translates texts, JSON, datasets and SRT/VTT. $1.50 per 1M source characters.
 
 - Apify Store: [https://apify.com/tidytools/web-page-translator](https://apify.com/tidytools/web-page-translator)
 - Actor ID: `tidytools/web-page-translator` (`Z8R6afk16yObrJais`)

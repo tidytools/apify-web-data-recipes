@@ -1,6 +1,6 @@
 # Article Summarizer & Web Page Summarizer - AI Text Summarizer
 
-AI summarizer for URLs, articles or your own text: TL;DR, bullets or executive summary, plus key points, topics, sentiment and keywords. Any language, JavaScript sites. No API key. $6/1,000.
+Summarize article and web page URLs in bulk. Enter a list of product announcements or other pages and get a short summary and key points per URL in your chosen language. Also accepts PDFs and text, with TL;DR, bullets or executive summary. $6 per 1,000; failed pages are free.
 
 - Apify Store: [https://apify.com/tidytools/web-page-summarizer](https://apify.com/tidytools/web-page-summarizer)
 - Actor ID: `tidytools/web-page-summarizer` (`UK839QHsFspWRaI7d`)

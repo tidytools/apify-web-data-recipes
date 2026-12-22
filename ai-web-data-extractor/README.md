@@ -1,6 +1,6 @@
 # AI Web Scraper - Extract Structured Data & URL to JSON
 
-AI scraper and AI extractor: list the fields or describe what you want, and an LLM reads each page and returns JSON. No selectors or code. One row per list item, follows detail links. $0.01/page.
+AI web scraper and AI extractor: URL to JSON. Name the fields or write a prompt, and an LLM reads each page and returns structured data. One row per list item, follows detail links, reads PDF and image documents. $0.01 per page with data. Failed pages are free.
 
 - Apify Store: [https://apify.com/tidytools/ai-web-data-extractor](https://apify.com/tidytools/ai-web-data-extractor)
 - Actor ID: `tidytools/ai-web-data-extractor` (`zuXZ7jgllbXStKb3f`)
@@ -8,8 +8,7 @@ AI scraper and AI extractor: list the fields or describe what you want, and an L
 
 ## Use case
 
-Paste a page URL into `urls`, name the fields in `fields` or describe them in one sentence, then run. Get structured JSON in `data`—no CSS selectors or code.
-Start with this single book page and its three fields. Missing values return as `null` rather than guessed answers.
+Bank statement, invoice and receipt extraction preserves monetary zeros. When monetary values are visible in the document text but every extracted monetary field is empty, the Actor returns a free retryable error and lists the URL in `RETRY_URLS`.
 
 ## Price (pay per event, Apify Free plan)
 

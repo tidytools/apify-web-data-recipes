@@ -8,7 +8,7 @@ Bulk website traffic rank from Chrome's real-user data: global Top 1K-1M rank, r
 
 ## Use case
 
-**Input:** a list of domains (or URLs, or e-mail addresses). **Output:** one row per domain with its worldwide rank tier (Top 1K ... Top 1M), its rank in each country, its top country and a 12-month trend. **Price:** $1.50 per 1,000 domains found; domains that are not listed, duplicates and invalid lines are free. No start fee.
+**Input:** a list of domains (or URLs, or e-mail addresses). **Output:** one row per domain with its worldwide rank tier (Top 1K ... Top 1M), its rank in each country, its top country and a 12-month global history and a 6-month trend. **Price:** $1.50 per 1,000 domains found; domains that are not listed, duplicates and invalid lines are free. No start fee.
 
 ## Price (pay per event, Apify Free plan)
 
@@ -29,7 +29,7 @@ This is the Actor's prefilled example input. All other fields have defaults; the
     "notion.so",
     "shopify.com",
     "bbc.co.uk",
-    "tools.yukai.uk"
+    "python.org"
   ],
   "countries": [
     "us",
@@ -43,33 +43,12 @@ This is the Actor's prefilled example input. All other fields have defaults; the
 From the Actor's documentation (section "Output example"):
 
 ```json
-{
-    "input": "apify.com",
-    "domain": "apify.com",
-    "found": true,
-    "globalRank": 100000,
-    "globalRankLabel": "Top 100K websites worldwide",
-    "trend": "up",
-    "globalRankSixMonthsAgo": 500000,
-    "monthsInGlobalTop1M": 12,
-    "topCountry": "de",
-    "topCountryName": "Germany",
-    "topCountryRank": 50000,
-    "topCountryRankLabel": "Top 50K in Germany",
-    "countryCount": 135,
-    "rankIn": { "us": 100000, "tw": 100000, "de": 50000 },
-    "countryRanks": [
-        { "country": "de", "countryName": "Germany", "rank": 50000, "rankLabel": "Top 50K" }
-    ],
-    "globalHistory": [
-        { "month": "2025-09", "rank": 500000 },
-        { "month": "2026-08", "rank": 100000 }
-    ],
-    "summary": "Top 100K worldwide; Top 50K in Germany; listed in 135 countries; 6-month trend: rising",
-    "origin": "https://apify.com",
-    "dataMonth": "2026-08",
-    "charged": true
-}
+[
+  {"domain":"present.test","found":true,"globalRank":10000,"dataMonth":"2026-10","dataRelease":"crux-test-2026-10","charged":true},
+  {"domain":"stale.test","found":true,"globalRank":50000,"dataMonth":"2026-08","dataRelease":"crux-test-2026-08","charged":true},
+  {"domain":"absent.test","found":false,"globalRank":null,"dataMonth":"2026-10","dataRelease":"crux-test-2026-10","charged":false},
+  {"domain":"malformed.test","found":false,"errorType":"backend_error","charged":false}
+]
 ```
 
 ## Run it

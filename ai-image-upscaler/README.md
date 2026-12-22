@@ -34,14 +34,7 @@ This is the Actor's prefilled example input. All other fields have defaults; the
 
 ## Sample output
 
-From the Actor's documentation (section "Output example"):
-
-```json
-[
-  {"sourceId":"tsv:2","input":"https://www.gstatic.com/webp/gallery/1.jpg","sourceLine":2,"sourceRow":{"sku":"A-01","imageUrl":"https://www.gstatic.com/webp/gallery/1.jpg","note":"front"},"outputUrl":"<run-kv-url>","outputKey":"<output-key>","width":1280,"height":960,"bytes":123456,"success":true,"resultStored":true,"chargeEligible":true,"durationMs":1500},
-  {"sourceId":"tsv:3","input":"not-a-url","sourceLine":3,"sourceRow":{"sku":"A-02","imageUrl":"not-a-url","note":"bad cell"},"success":false,"errorType":"invalid_url","error":"invalid_url","resultStored":false,"chargeEligible":false,"durationMs":0}
-]
-```
+See the output examples on the [Store page](https://apify.com/tidytools/ai-image-upscaler).
 
 ## Run it
 

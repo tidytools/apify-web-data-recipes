@@ -15,7 +15,6 @@ App Store scraper for iOS app reviews and app details from Apple's official publ
 | Event | Price per 1,000 |
 |---|---|
 | Review | $0.10 |
-| App details | $1.00 |
 | AI insights | $20.00 |
 
 Paid plans get the same or lower prices. See the Store page for what is and is not charged.

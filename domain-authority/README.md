@@ -1,6 +1,6 @@
 # Domain Authority Checker - Backlinks & Traffic Rank, Bulk
 
-Bulk domain authority from open web data: 0-100 authority score, referring domains, web graph rank, Majestic referring subnets and Chrome traffic rank for any domain. No Ahrefs or Moz login. $3 per 1,000 domains.
+Bulk domain authority checker from open web data: 0-100 authority score, referring domains, web graph rank, Majestic rank and Chrome traffic rank per domain. No SEO tool login. $3 per 1,000 domains with data; unlinked domains, duplicates and invalid lines are free.
 
 - Apify Store: [https://apify.com/tidytools/domain-authority](https://apify.com/tidytools/domain-authority)
 - Actor ID: `tidytools/domain-authority` (`d2qqhs32rIPvhdnbh`)
@@ -8,7 +8,7 @@ Bulk domain authority from open web data: 0-100 authority score, referring domai
 
 ## Use case
 
-**Paste a list of domains, get an authority score (0-100), referring domains and a traffic rank for each one, at $3 per 1,000 domains with data.** Domains that nothing links to, duplicates and invalid lines are free.
+**Paste a list of domains. Get a 0-100 authority score, referring domains (backlinks) and a traffic rank for each one. $3.00 per 1,000 domains with data.** Domains that no other site links to, duplicates and invalid lines are free. There is no start fee.
 
 ## Price (pay per event, Apify Free plan)
 
@@ -27,7 +27,7 @@ This is the Actor's prefilled example input. All other fields have defaults; the
   "domains": [
     "apify.com",
     "wikipedia.org",
-    "tools.yukai.uk",
+    "python.org",
     "github.com",
     "bbc.co.uk"
   ]

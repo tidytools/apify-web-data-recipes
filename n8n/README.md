@@ -1,6 +1,6 @@
 # n8n workflows
 
-Ten previously published workflows plus one WhatsApp voice-note example. The WhatsApp example has only local JSON and simulated-payload tests; its n8n import and live provider delivery have not been verified.
+Ten previously published workflows plus WhatsApp and exhibitor examples. Each example has only local JSON and simulated-payload tests; its n8n import and live provider delivery have not been verified.
 
 **Requirements:** the verified Apify community node `@apify/n8n-nodes-apify` (Settings > Community nodes; on n8n Cloud, enable verified community nodes). The workflows set a cost cap
 (`maxTotalChargeUsd`), which needs node version 0.7.0 or newer; on an older version, delete that field. After importing, add your own Apify credential
@@ -10,6 +10,7 @@ Ten previously published workflows plus one WhatsApp voice-note example. The Wha
 
 | Workflow | Schedule | Output | TidyTools Actor |
 |---|---|---|---|
+| [Exhibitor fit and contacts](n8n-exhibitors-fit-contacts-sheets.workflow.json) | Mondays, 08:00 | Google Sheets (append) | Trade show exhibitors, Website Classifier, Website Contact Extractor |
 | [AI crawler access, weekly](#weekly-ai-crawler-access-check-with-slack-alerts) | weekly | Slack | ai-crawler-access-checker |
 | [Competitor pricing pages](#competitor-pricing-page-monitor-with-slack-alerts) | daily | Slack | website-change-monitor |
 | [New jobs at target companies](#new-job-openings-at-target-companies-to-google-sheets) | daily | Google Sheets | ats-career-site-jobs |

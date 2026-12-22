@@ -1,6 +1,6 @@
-# RAG Web Browser - Web Search to Markdown for AI
+# RAG Web Browser - URLs to Markdown for AI
 
-Search the web (DuckDuckGo, Bing) and read the top pages as Markdown for LLMs and RAG, or read a list of URLs. Searching is free; blocked pages are free.
+Read public URLs as Markdown for LLMs and RAG. Keyword search is temporarily unavailable. Failed pages and keyword-only runs are free.
 
 - Apify Store: [https://apify.com/tidytools/rag-web-browser](https://apify.com/tidytools/rag-web-browser)
 - Actor ID: `tidytools/rag-web-browser` (`fKOhB9ri7Mo9XsfqC`)
@@ -8,7 +8,7 @@ Search the web (DuckDuckGo, Bing) and read the top pages as Markdown for LLMs an
 
 ## Use case
 
-Search the web and return up to 1–10 readable results as clean Markdown for LLMs, AI agents and RAG pipelines, or read a list of URLs. Search result pages are rendered in a real Chrome (DuckDuckGo first, then Bing) and parsed into ranked results; each candidate page is then read with the TidyTools Smart Fetch backend. Searching is free: you pay only for pages returned as Markdown.
+Keyword search is temporarily unavailable. Keyword-only runs return a free `search_blocked` row. You can still read public URLs as clean Markdown for LLMs, AI agents and RAG pipelines.
 
 ## Price (pay per event, Apify Free plan)
 
@@ -24,19 +24,13 @@ This is the Actor's prefilled example input. All other fields have defaults; the
 
 ```json
 {
-  "query": "best open source vector database"
+  "query": "https://example.com/"
 }
 ```
 
 ## Sample output
 
-From the Actor's documentation (section "Output"):
-
-```json
-{"url":"https://realpython.com/async-io-python/","title":"Python's asyncio: A Hands-On Walkthrough – Real Python","rank":1,"engine":"duckduckgo",
- "searchResult":{"rank":1,"title":"Python's asyncio: A Hands-On Walkthrough – Real Python","snippet":"Python's asyncio library enables you to write concurrent code …","engine":"duckduckgo"},
- "markdown":"# Python's asyncio: A Hands-On Walkthrough …","fetchedAt":"2026-10-22T05:52:10.000Z","success":true,"charged":null,"chargedEvents":null}
-```
+See the output examples on the [Store page](https://apify.com/tidytools/rag-web-browser).
 
 ## Run it
 

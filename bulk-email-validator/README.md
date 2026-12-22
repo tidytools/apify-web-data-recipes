@@ -1,6 +1,6 @@
 # Email Verification — Bulk CSV List Cleaner
 
-Email verification for bulk CSV lists without SMTP mailbox checks: syntax, domain and MX, disposable, role and free-provider flags, and typo suggestions. Upload CSV, use API or another Actor's dataset. Failed lines free. $0.50 per 1,000.
+Email verification for bulk CSV lists without SMTP mailbox checks: syntax, domain and MX, disposable, role and free-provider flags, typo fixes. In a 40-address test, 7 of 8 domain typos got a fix and 8 of 8 role addresses were flagged. CSV, API or Actor dataset. Failed lines free. $0.50 per 1,000.
 
 - Apify Store: [https://apify.com/tidytools/bulk-email-validator](https://apify.com/tidytools/bulk-email-validator)
 - Actor ID: `tidytools/bulk-email-validator` (`haMAC5lJnzZmQcyqh`)
@@ -8,7 +8,7 @@ Email verification for bulk CSV lists without SMTP mailbox checks: syntax, domai
 
 ## Use case
 
-**Verify and clean a bulk CSV email list, pasted addresses or a lead scraper's dataset (in Apify Console or through the API). Each address gets a verdict (valid, risky or invalid), a 0–100 score and a reason from syntax, domain and MX, disposable, role and typo checks. Mailboxes are not probed with SMTP. Pay $0.50 per 1,000 addresses; syntax errors, failed lookups and duplicates are free.**
+**Verify and clean a bulk CSV email list, pasted addresses or a lead scraper's dataset.** Each address gets a verdict (valid, risky or invalid), a 0–100 score and a reason from syntax, domain and MX, disposable, role and typo checks. You pay $0.50 per 1,000 addresses; syntax errors, failed lookups and duplicates are free.
 
 ## Price (pay per event, Apify Free plan)
 

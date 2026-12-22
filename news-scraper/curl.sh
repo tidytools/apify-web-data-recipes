@@ -14,6 +14,7 @@ curl -sS -X POST "https://api.apify.com/v2/acts/tidytools~news-scraper/run-sync-
     "OpenAI OR Anthropic",
     "\"electric vehicle\" battery -recall"
   ],
+  "newsSource": "googleNews",
   "languages": [
     "en"
   ],

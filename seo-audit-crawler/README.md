@@ -1,6 +1,6 @@
 # SEO Audit Tool - SEO Checker, Site Audit & Core Web Vitals
 
-SEO crawler for technical SEO audits, JS sites too: 0-100 SEO score and fix hints per page, site report (duplicate titles, broken pages, missing H1, meta, alt), optional Core Web Vitals. $5/1k pages.
+SEO audit tool and site audit crawler for technical and on-page SEO, JavaScript sites too: 0-100 score and a fix hint per issue, site report (duplicate titles, broken internal pages, missing H1, meta, alt, sitemap, hreflang), optional Core Web Vitals. $5 per 1,000 pages; failed pages are free.
 
 - Apify Store: [https://apify.com/tidytools/seo-audit-crawler](https://apify.com/tidytools/seo-audit-crawler)
 - Actor ID: `tidytools/seo-audit-crawler` (`V1FNXB9GeyVft8LTH`)
@@ -8,17 +8,14 @@ SEO crawler for technical SEO audits, JS sites too: 0-100 SEO score and fix hint
 
 ## Use case
 
-**For SEO agencies, consultants and site owners:** use this SEO Audit Tool, SEO Checker and Site Audit to crawl whole sites, compare your site with competitors side by side, and see what changed since the previous run.
-**From $0.005 per audited page on Free/Bronze; failed pages are free.** Download the printable `REPORT_HTML` client report after the run (or save it as a PDF). Optional PageSpeed measurements have a separate charge.
-**AI search readiness is included at the same page price:** each site's report now checks AI crawler rules in robots.txt, `/llms.txt`, JSON-LD coverage and answer-style headings, with a 0–100 signal score and up to five fixes. It does not promise that ChatGPT, Perplexity or Google AI will cite your site.
-**Weekly monitoring, only regressions:** run a saved input from a weekly Apify Schedule with `compareWithPrevious: true`, `weeklyChangesDigest: true` and a fixed `monitorName`. Each run's `WEEKLY_CHANGES` record then lists only new issues, score drops and pages no longer found ([setup steps](#weekly-schedule-setup)). Audited pages are still billed at the page price; the comparison and digest add no charge.
+This SEO crawler runs a technical SEO audit of a whole site, including JavaScript sites. Each audited page gets a 0-100 SEO score, category scores and a fix hint for every issue. Each run also writes a site report covering duplicate titles, broken internal pages, missing H1, meta descriptions, alt text, sitemap, canonical and hreflang.
 
 ## Price (pay per event, Apify Free plan)
 
 | Event | Price per 1,000 |
 |---|---|
 | Audited page | $5.00 |
-| PageSpeed measurement | $5.00 |
+| PageSpeed measurement | $2.00 |
 
 Paid plans get the same or lower prices. See the Store page for what is and is not charged.
 

@@ -1,4 +1,4 @@
-"""Audio Transcription - Speech to Text, Audio to Text, Whisper: run the Actor on Apify and print the results.
+"""Audio Transcription - Video to Text, Audio to Text, Whisper: run the Actor on Apify and print the results.
 
 Store page: https://apify.com/tidytools/audio-transcriber
 Setup:      pip install apify-client
@@ -17,6 +17,7 @@ MAX_TOTAL_CHARGE_USD = Decimal("1.00")  # cost cap: the run stops charging at th
 RUN_INPUT = {   'urls': ['https://webcapture-api.yukailin.workers.dev/samples/speech-sample.wav'],
     'maxEpisodesPerFeed': 1,
     'contentPackSubtitleLanguages': [],
+    'speakerQuality': 'standard',
     'subtitleLanguages': []}
 
 

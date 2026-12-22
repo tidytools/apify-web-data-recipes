@@ -1,6 +1,6 @@
-# Audio Transcription - Speech to Text, Audio to Text, Whisper
+# Audio Transcription - Video to Text, Audio to Text, Whisper
 
-Bulk audio transcription with Whisper: transcribe audio to text, video to text, speech to text, MP3 to text, YouTube video transcription, podcast RSS, Google Drive/Dropbox links. SRT/VTT subtitle generator, speaker diarization, TXT/Markdown, 90+ languages. $0.006/min.
+Whisper speech to text for audio, video, YouTube, TikTok, Reels and podcast RSS. MP3 to text, SRT/VTT subtitles, timestamps. 2.07% avg word error on 20 short one-speaker English clips vs 3.22% for faster-whisper small. $0.006/started minute with speaker labels. Failed/silent files free.
 
 - Apify Store: [https://apify.com/tidytools/audio-transcriber](https://apify.com/tidytools/audio-transcriber)
 - Actor ID: `tidytools/audio-transcriber` (`3W2KtIbvHitDH8GCc`)
@@ -8,7 +8,7 @@ Bulk audio transcription with Whisper: transcribe audio to text, video to text, 
 
 ## Use case
 
-**Turn an audio file, video link or podcast RSS feed into searchable text with timestamps and downloadable SRT, VTT, TXT and Markdown files.**
+Turn audio files, video links, TikTok videos, Instagram Reels and podcast RSS feeds into text, with SRT and VTT subtitles for timed speech. Send a link instead of a file: each file can be up to 2 GB, so a long MP3 does not have to be split first. You pay $0.006 per started audio minute on the Free and Starter plans. Failed, silent and skipped files are free, and there is no start fee.
 
 ## Price (pay per event, Apify Free plan)
 
@@ -19,6 +19,9 @@ Bulk audio transcription with Whisper: transcribe audio to text, video to text, 
 | AI summary and chapters | $10.00 |
 | Podcast content pack | $100.00 |
 | Translated subtitles (per minute and language) | $2.00 |
+| Meeting notes Plus (Claude Haiku) | $4.50 |
+| Meeting notes Pro (Claude Sonnet) | $40.00 |
+| Transcript translation (per minute) | $0.90 |
 
 Paid plans get the same or lower prices. See the Store page for what is and is not charged.
 
@@ -33,6 +36,7 @@ This is the Actor's prefilled example input. All other fields have defaults; the
   ],
   "maxEpisodesPerFeed": 1,
   "contentPackSubtitleLanguages": [],
+  "speakerQuality": "standard",
   "subtitleLanguages": []
 }
 ```

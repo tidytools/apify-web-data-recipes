@@ -15,7 +15,7 @@ curl -sS -X POST "https://api.apify.com/v2/acts/tidytools~domain-overview/run-sy
     "figma.com",
     "apify.com",
     "bbc.co.uk",
-    "tools.yukai.uk"
+    "python.org"
   ]
 }
 JSON

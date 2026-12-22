@@ -1,4 +1,4 @@
-// RAG Web Browser - Web Search to Markdown for AI: run the Actor on Apify and print the results.
+// RAG Web Browser - URLs to Markdown for AI: run the Actor on Apify and print the results.
 // Store page: https://apify.com/tidytools/rag-web-browser
 // Setup: npm install apify-client
 //        export APIFY_TOKEN=your_token   (Apify Console > Settings > API & Integrations)
@@ -10,7 +10,7 @@ const ACTOR_ID = 'tidytools/rag-web-browser';
 const MAX_TOTAL_CHARGE_USD = 1.0; // cost cap: the run stops charging at this amount
 
 const input = {
-    "query": "best open source vector database"
+    "query": "https://example.com/"
 };
 
 const token = process.env.APIFY_TOKEN;

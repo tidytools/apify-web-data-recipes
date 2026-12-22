@@ -15,6 +15,7 @@ ACTOR_ID = "tidytools/news-scraper"
 MAX_TOTAL_CHARGE_USD = Decimal("1.00")  # cost cap: the run stops charging at this amount
 
 RUN_INPUT = {   'keywords': ['OpenAI OR Anthropic', '"electric vehicle" battery -recall'],
+    'newsSource': 'googleNews',
     'languages': ['en'],
     'maxArticles': 50}
 

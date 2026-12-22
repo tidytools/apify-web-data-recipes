@@ -59,6 +59,7 @@ From the Actor's documentation (section "Output example (October 2026: a real ro
         "role": null,
         "sourceUrl": null,
         "errorType": "no_people",
+        "reasonDetail": "no_people_found",
         "error": "No people for example-bakery.com: no team, leadership or board list found on 3 page(s) read (not charged)",
         "charged": false,
         "observedAt": "2026-10-23T08:10:00.000Z"

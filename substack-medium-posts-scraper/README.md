@@ -62,6 +62,7 @@ From the Actor's documentation (section "Output example: post (Substack, free)")
     "audience": "everyone",
     "likes": 250,
     "restacks": 3,
+    "commentCount": 4,
     "substackPostType": "newsletter",
     "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/9fed347c-0e02-4190-a590-1236719b99de_9213x6142.jpeg",
     "charged": true

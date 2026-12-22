@@ -1,6 +1,6 @@
 # Website Email Extractor for Google Maps Leads & Domain Lists
 
-Website email extractor and contact details scraper for bulk domain lists: best email per site with MX check, phones and social links. Also adds emails to Google Maps results (does not scrape Maps itself). $2/1,000 sites; nothing found = free.
+Email scraper for domain lists, company names, PDFs or a Google Maps dataset: extract emails from websites, best email (MX checked), phones, socials. Shared-inbox candidates on 25 of 30 readable test sites vs 17 with regex. $2 per 1,000 sites with a contact; nothing found free. Does not scrape Maps.
 
 - Apify Store: [https://apify.com/tidytools/website-contact-extractor](https://apify.com/tidytools/website-contact-extractor)
 - Actor ID: `tidytools/website-contact-extractor` (`kFhBWk7SCYTakF6Fn`)
@@ -8,16 +8,14 @@ Website email extractor and contact details scraper for bulk domain lists: best 
 
 ## Use case
 
-**Paste a list of websites, get one row per website with its emails, phone numbers and social profiles** (LinkedIn, Facebook, Instagram, X, YouTube, TikTok and more), ready for CSV, Google Sheets or your CRM. Company names (with a city) and a Google Maps scraper's dataset work too; this Actor reads the listed websites and does not scrape Google Maps itself.
+**Turn a list of company websites or Google Maps leads into a contact sheet: the best email (MX checked), phone numbers and social profiles for each business, with the page each one came from.**
+Paste domains, company names, PDF links or a Maps dataset ID and export CSV, Excel or JSON; no API key or login. $2 per 1,000 websites where a contact is found, no start fee; websites with nothing found are free.
 
 ## Price (pay per event, Apify Free plan)
 
 | Event | Price per 1,000 |
 |---|---|
 | Processed website | $2.00 |
-| Validated email | $1.00 |
-| Additional page | $3.00 |
-| Decision maker | $3.00 |
 
 Paid plans get the same or lower prices. See the Store page for what is and is not charged.
 

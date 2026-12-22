@@ -13,7 +13,7 @@ curl -sS -X POST "https://api.apify.com/v2/acts/tidytools~domain-authority/run-s
   "domains": [
     "apify.com",
     "wikipedia.org",
-    "tools.yukai.uk",
+    "python.org",
     "github.com",
     "bbc.co.uk"
   ]

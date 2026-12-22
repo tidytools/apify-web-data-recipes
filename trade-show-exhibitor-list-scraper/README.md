@@ -1,6 +1,6 @@
-# Exhibitor List Scraper - Trade Show Exhibitors, Expo Exhibitors
+# Exhibitor List Scraper - Trade Show Exhibitors, Expo Directory
 
-Export trade show exhibitors and expo exhibitors from public Map Your Show, a2z/Personify and ExpoFP directories. Recent indexed shows can return a clearly marked 10-company preview if the live list fails. Company data only.
+B2B trade show lead lists in CSV from Map Your Show, a2z, ExpoFP, Swapcard or AI for other expo lists: company, booth, hall, website, country when listed. $0.50/1,000 name-and-booth rows, lowest of 3 Store rates checked 21 Dec 2026; $3/1,000 detailed or AI rows. No start fee. No personal emails.
 
 - Apify Store: [https://apify.com/tidytools/trade-show-exhibitor-list-scraper](https://apify.com/tidytools/trade-show-exhibitor-list-scraper)
 - Actor ID: `tidytools/trade-show-exhibitor-list-scraper` (`kF9CLDGcwUS4BehnG`)
@@ -8,7 +8,8 @@ Export trade show exhibitors and expo exhibitors from public Map Your Show, a2z/
 
 ## Use case
 
-**Find company exhibitors from public trade show directories**: it turns a show's exhibitor directory into a clean company list — one row per exhibiting company with **name, booth, hall, website, country** (plus categories, city, description, logo and profile link when the directory publishes them), together with the event name and dates. Exhibitor directories on **a2z / Personify**, **ExpoFP**, **Map Your Show**, public **Swapcard** exhibitor pages, and company/booth tables are read directly; other directory pages use **AI extraction**. Paste the directory URL, or just the event's own website: the Actor finds the directory platform behind it and reads the **public data the directory page itself loads**. No login, no browser for the supported platforms, and **company data only**.
+**Turn a trade show's public exhibitor directory into a CSV prospect list: one row per exhibiting company, with booth, hall, website, country and categories when the show publishes them.**
+Paste the directory or the event website; Map Your Show, a2z/Personify, ExpoFP and public Swapcard are read natively, other lists with AI. From $0.50 per 1,000 rows, no start fee; a directory that returns no exhibitor rows is free (cached `index_preview` rows are charged).
 
 ## Price (pay per event, Apify Free plan)
 
@@ -17,6 +18,7 @@ Export trade show exhibitors and expo exhibitors from public Map Your Show, a2z/
 | Exhibitor | $3.00 |
 | Exhibitor (name and booth only) | $0.50 |
 | Exhibitor (AI-extracted) | $3.00 |
+| AI enrichment (add-on) | $0.50 |
 
 Paid plans get the same or lower prices. See the Store page for what is and is not charged.
 

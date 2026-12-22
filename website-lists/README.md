@@ -1,6 +1,6 @@
 # Websites by Technology - BuiltWith Alternative & Store Leads
 
-Lists of websites that use a technology, by country: Shopify stores in Germany, WordPress sites in Taiwan, HubSpot users in the UK. Candidates come from Chrome's top 1K-1M websites per country; each home page is checked live. $5 per 1,000 websites found; scanning is free.
+BuiltWith alternative for lead lists: websites by technology and country, like Shopify store leads in Germany, WordPress sites in Taiwan or HubSpot users in the UK. Candidates are Chrome's top 1K-1M sites per country; each home page is checked live. $5 per 1,000 found; scanning is free.
 
 - Apify Store: [https://apify.com/tidytools/website-lists](https://apify.com/tidytools/website-lists)
 - Actor ID: `tidytools/website-lists` (`V2bdPhQNV5k4k0CnM`)
@@ -8,7 +8,8 @@ Lists of websites that use a technology, by country: Shopify stores in Germany, 
 
 ## Use case
 
-**Pick a technology and countries, get a list of matching websites** (domain, title, full tech stack with evidence, popularity bucket, e-mail provider): **$5.00 per 1,000 websites found** ($0.005 each, shown on the Pricing tab). Websites that do not match, cannot be read, duplicates and invalid inputs are free, and so is a run that finds nothing; no start fee. Data: Google's public Chrome UX Report top lists (monthly; check `dataRelease` in each run's results for the list month) for the candidates, and each home page read live at run time for the technologies. Jump to [How to use it](#how-to-use-it).
+**Build a lead list of websites that run a given technology in the countries you sell to: Shopify stores in Germany, WordPress sites in Taiwan, HubSpot users in the UK.**
+Pick technologies and countries; each candidate home page is checked live and every match shows its evidence and full tech stack. $5 per 1,000 websites found, no start fee; scanning non-matching sites is free.
 
 ## Price (pay per event, Apify Free plan)
 

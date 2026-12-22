@@ -1,6 +1,6 @@
 # YouTube Transcript Scraper - Timestamps, No API Key or Login
 
-YouTube transcript API without a YouTube API key: transcripts with timestamps from videos, channels or playlists, manual or auto captions in any language, plus title, channel, views and date. Optional speech-to-text. Failed videos free. $2/1,000.
+YouTube transcript API with timestamps for videos, channels, playlists and search. Translation and speech-to-text optional. No API key. With original-language captions allowed, 25 of 30 test videos got subtitles vs 15 for a local script. $2/1,000; allowOtherCaptions false = strict. Failures free.
 
 - Apify Store: [https://apify.com/tidytools/youtube-transcript](https://apify.com/tidytools/youtube-transcript)
 - Actor ID: `tidytools/youtube-transcript` (`HquiZorfA0G2SsVDc`)
@@ -9,10 +9,11 @@ YouTube transcript API without a YouTube API key: transcripts with timestamps fr
 ## Use case
 
 - **$2 per 1,000 caption transcripts** (FREE/BRONZE rate; speech-to-text for videos without captions is billed per audio minute), no start fee; failed and no-caption videos are free.
-- **No YouTube API key, cookies or login**: paste video, channel or playlist links.
+- **No YouTube API key, cookies or login**: paste video, channel or playlist links, or search YouTube by keyword.
 - **Every failure says why** (`failureReason`), and each result says which language and caption type (`source`) you got.
 - Timestamps on by default (`segments`), Markdown video notes, RAG chunks that link to the second in the video and a channel digest, all at no extra charge.
 - **Optional simple output:** set `compactTranscript: true` for `videoUrl` and caption segments with `start`, `end`, `text`; the default output still uses `url` and `start`, `duration`, `text`.
+- **SRT and WebVTT in one API response:** set `inlineSubtitles: true` with `subtitleFormats` to get the transcript and selected subtitle text from the same raw dataset request. Subtitles keep their original timing when `includeTimestamps: false`.
 - **Optional subtitle downloads:** set `subtitleFormats: ["srt", "vtt"]` to add `subtitleSrtUrl` and `subtitleVttUrl` to successful rows. Select either format alone if preferred. These files are included at no extra charge.
 
 ## Price (pay per event, Apify Free plan)
@@ -21,6 +22,8 @@ YouTube transcript API without a YouTube API key: transcripts with timestamps fr
 |---|---|
 | Video transcript | $2.00 |
 | Speech-to-text minute | $6.00 |
+| Translated transcript, YouTube translation (per video) | $0.70 |
+| Translated transcript, AI translation (per 10 minutes) | $6.00 |
 
 Paid plans get the same or lower prices. See the Store page for what is and is not charged.
 
@@ -53,6 +56,9 @@ From the Actor's documentation (section "Output example"):
   "durationSec": 19,
   "viewCount": 439408167,
   "requestedLanguages": [],
+  "deliveredLanguage": "en",
+  "usedCaptionFallback": false,
+  "fallbackReason": null,
   "language": "en",
   "languageMatch": null,
   "source": "manual_captions",

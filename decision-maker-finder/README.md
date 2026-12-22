@@ -60,6 +60,7 @@ From the Actor's documentation (section "Output example"):
         "personName": "Jan Curn",
         "jobTitle": "Founder & CEO",
         "role": "founder",
+        "seniority": "executive",
         "sourceUrl": "https://apify.com/about",
         "sources": ["https://apify.com/about"],
         "via": "card",
@@ -76,7 +77,8 @@ From the Actor's documentation (section "Output example"):
         "role": null,
         "sourceUrl": null,
         "errorType": "no_people",
-        "error": "No people for example-bakery.com: no team, leadership or board list found on 3 page(s) read (not charged)",
+        "reasonDetail": "no_people_found",
+        "error": "No people for example-bakery.com: no team, leadership or board list found on 3 page(s) read; try a direct leadership page URL if you have one (not charged)",
         "charged": false,
         "observedAt": "2026-10-23T08:10:00.000Z"
     }

@@ -1,5 +1,5 @@
 #!/usr/bin/env sh
-# Real Estate Listing Extractor - Price, Beds, Area & Agent: run the Actor, wait for it (up to 300 s) and print the dataset items as JSON.
+# Real Estate Scraper - Listing Price, Beds, Area & Agent: run the Actor, wait for it (up to 300 s) and print the dataset items as JSON.
 # Store page: https://apify.com/tidytools/real-estate-listing-extractor
 # Usage: export APIFY_TOKEN=your_token && sh curl.sh
 # maxTotalChargeUsd is a cost cap: the run stops charging at this amount.

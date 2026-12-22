@@ -15,7 +15,7 @@ const input = {
         "figma.com",
         "apify.com",
         "bbc.co.uk",
-        "tools.yukai.uk"
+        "python.org"
     ]
 };
 

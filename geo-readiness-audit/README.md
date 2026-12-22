@@ -15,7 +15,6 @@ AEO with a fix plan, not just a score: for each buyer question, see which page C
 | Event | Price per 1,000 |
 |---|---|
 | Audited website | $30.00 |
-| Sampled page | $4.00 |
 | Target question analyzed | $10.00 |
 
 Paid plans get the same or lower prices. See the Store page for what is and is not charged.

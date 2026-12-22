@@ -13,7 +13,7 @@ const input = {
     "domains": [
         "apify.com",
         "wikipedia.org",
-        "tools.yukai.uk",
+        "python.org",
         "github.com",
         "bbc.co.uk"
     ]

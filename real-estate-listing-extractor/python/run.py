@@ -1,4 +1,4 @@
-"""Real Estate Listing Extractor - Price, Beds, Area & Agent: run the Actor on Apify and print the results.
+"""Real Estate Scraper - Listing Price, Beds, Area & Agent: run the Actor on Apify and print the results.
 
 Store page: https://apify.com/tidytools/real-estate-listing-extractor
 Setup:      pip install apify-client

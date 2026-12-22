@@ -1,4 +1,4 @@
-"""RAG Web Browser - Web Search to Markdown for AI: run the Actor on Apify and print the results.
+"""RAG Web Browser - URLs to Markdown for AI: run the Actor on Apify and print the results.
 
 Store page: https://apify.com/tidytools/rag-web-browser
 Setup:      pip install apify-client
@@ -14,7 +14,7 @@ from apify_client import ApifyClient
 ACTOR_ID = "tidytools/rag-web-browser"
 MAX_TOTAL_CHARGE_USD = Decimal("1.00")  # cost cap: the run stops charging at this amount
 
-RUN_INPUT = {'query': 'best open source vector database'}
+RUN_INPUT = {'query': 'https://example.com/'}
 
 
 def main():

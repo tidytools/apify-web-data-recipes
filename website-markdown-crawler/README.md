@@ -8,7 +8,7 @@ Website to Markdown crawler for RAG and LLMs: crawl a website or docs site into 
 
 ## Use case
 
-**Website to Markdown Crawler converts a website to Markdown for RAG: give it a start URL (a docs site, help center or blog) and get clean, LLM-ready Markdown for every page, RAG chunks with heading paths and one combined `OUTPUT.md`, for $1 per 1,000 pages ($2.50 when a real browser is needed), compute included. Failed, blocked and duplicate pages are free.**
+**Website to Markdown Crawler converts a website to Markdown for RAG: turn a docs site, help center or blog into clean, LLM-ready Markdown: one row per page, RAG chunks with heading paths and one combined `OUTPUT.md` for the whole site.** It costs $1 per 1,000 pages ($2.50 when a real browser is needed), compute included, and failed, blocked and duplicate pages are free.
 
 ## Price (pay per event, Apify Free plan)
 

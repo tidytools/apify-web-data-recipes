@@ -1,6 +1,6 @@
 # Google Trends Scraper - Interest, Regions, Trending Now
 
-Batch-compare Google Trends keywords by country and time, e.g. {"searchTerms":["chatgpt, claude"],"geo":"US"}. On 429 it cools down and retries; partial results, only successful reports charged. Interest over time, by region, related queries, Trending Now, CSV. $2 per 1,000 term reports.
+Google Trends scraper and API alternative: track a keyword list daily or compare up to 5 terms by country and time range. Interest over time, by region, top and rising related queries, plus Trending Now. $2 per 1,000 term reports, no start fee. Rate-limited or failed searches are free.
 
 - Apify Store: [https://apify.com/tidytools/google-trends-scraper](https://apify.com/tidytools/google-trends-scraper)
 - Actor ID: `tidytools/google-trends-scraper` (`VFeRdMvjUYJ1Vubtj`)
@@ -8,9 +8,8 @@ Batch-compare Google Trends keywords by country and time, e.g. {"searchTerms":["
 
 ## Use case
 
-**Compare batches of Google Trends keywords by country and time range; comma-separated terms in one search are compared on the same scale.**
-Paste this batch input: `{"searchTerms":["chatgpt, claude, gemini","sourdough"],"geo":"US","timeRange":"today 12-m"}` (each array entry is one search).
-**If Google rate-limits a search, the Actor cools down and retries; it returns completed reports plus free failure rows for the rest, and charges only successful reports.**
+**See whether searches for your keywords are rising, where, and what people search next: Google Trends interest over time, by region and top and rising related queries, plus today's Trending Now list.**
+Paste a keyword list (or up to 5 comma-separated terms to compare on one chart) and export JSON or CSV, no API key. $2 per 1,000 term reports, no start fee; searches Google rate-limits or has no data for are free.
 
 ## Price (pay per event, Apify Free plan)
 

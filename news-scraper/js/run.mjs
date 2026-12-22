@@ -14,6 +14,7 @@ const input = {
         "OpenAI OR Anthropic",
         "\"electric vehicle\" battery -recall"
     ],
+    "newsSource": "googleNews",
     "languages": [
         "en"
     ],

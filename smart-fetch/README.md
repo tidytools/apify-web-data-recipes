@@ -16,7 +16,6 @@ Give it URLs and get each page back as **clean Markdown**, optionally the **HTML
 |---|---|
 | Page (HTTP) | $1.00 |
 | Page (browser) | $3.00 |
-| Region fee | $2.00 |
 
 Paid plans get the same or lower prices. See the Store page for what is and is not charged.
 

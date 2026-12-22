@@ -8,7 +8,7 @@ Bulk tech stack detector and website technology lookup for site lists: CMS, e-co
 
 ## Use case
 
-**Tech Stack Detector detects the tech stack of websites in bulk: give it a list of domains (or a lead-list dataset) and get each site's CMS, e-commerce platform, frameworks, analytics, hosting and e-mail provider, with the evidence for every detection, for $7 per 1,000 websites. A BuiltWith / Wappalyzer alternative; sites with no technology detected and sites that fail are free.**
+**Give Tech Stack Detector a list of domains or a lead-list dataset and get each site's CMS, e-commerce platform, frameworks, analytics, hosting and e-mail provider, with the evidence behind every detection.** It costs $7 per 1,000 websites, with no start fee. A BuiltWith / Wappalyzer alternative. Sites with no technology detected and sites that fail are free.
 
 ## Price (pay per event, Apify Free plan)
 

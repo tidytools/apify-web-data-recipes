@@ -1,6 +1,6 @@
 # Domain Overview - Semrush & Ahrefs Alternative, Tech & Hiring
 
-One row per domain: traffic rank (global and by country, 12-month trend), authority and referring domains, tech stack, open jobs, domain age and AI crawler policy. Bulk lists, no logins. $10 per 1,000 domains; unreadable websites free.
+One row per domain: traffic rank (global and by country, 6-month global trend), authority and referring domains, tech stack, open jobs, domain age and AI crawler policy. Bulk lists, no logins. $10 per 1,000 domains; unreadable websites free.
 
 - Apify Store: [https://apify.com/tidytools/domain-overview](https://apify.com/tidytools/domain-overview)
 - Actor ID: `tidytools/domain-overview` (`qUmyFGvHNegwY3URy`)
@@ -8,7 +8,7 @@ One row per domain: traffic rank (global and by country, 12-month trend), author
 
 ## Use case
 
-**Input:** a list of domains (or URLs, e-mail addresses, or another run's dataset). **Output:** one row per domain with traffic rank, authority, tech stack, open jobs, domain age and AI crawler policy. **Price:** $10 per 1,000 domains ($0.01 each), only when the website could be read; unreadable websites, duplicates and invalid lines are free. No start fee.
+**Input:** a list of domains (or URLs, e-mail addresses, or another run's dataset). **Output:** one row per domain with traffic rank tier, authority, tech stack, open jobs, domain age and AI crawler policy. **Price:** $10 per 1,000 domains ($0.01 each), only when the website could be read; unreadable websites, duplicates and invalid lines are free. No start fee.
 
 ## Price (pay per event, Apify Free plan)
 
@@ -29,7 +29,7 @@ This is the Actor's prefilled example input. All other fields have defaults; the
     "figma.com",
     "apify.com",
     "bbc.co.uk",
-    "tools.yukai.uk"
+    "python.org"
   ]
 }
 ```
