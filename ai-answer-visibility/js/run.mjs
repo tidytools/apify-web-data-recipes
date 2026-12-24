@@ -1,4 +1,4 @@
-// AI Visibility Tracker - Gemini Brand Mentions & Citations: run the Actor on Apify and print the results.
+// AI Visibility Tracker & Brand Mention Monitor | GPT + Claude: run the Actor on Apify and print the results.
 // Store page: https://apify.com/tidytools/ai-answer-visibility
 // Setup: npm install apify-client
 //        export APIFY_TOKEN=your_token   (Apify Console > Settings > API & Integrations)

@@ -18,8 +18,7 @@ RUN_INPUT = {   'technologies': ['Shopify'],
     'countries': ['US'],
     'maxRank': 100000,
     'skipTopRank': 10000,
-    'maxResults': 10,
-    'maxSitesToScan': 300}
+    'maxResults': 10}
 
 
 def main():

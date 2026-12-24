@@ -1,6 +1,6 @@
 # SEO Audit Tool - SEO Checker, Site Audit & Core Web Vitals
 
-SEO audit tool and site audit crawler for technical and on-page SEO, JavaScript sites too: 0-100 score and a fix hint per issue, site report (duplicate titles, broken internal pages, missing H1, meta, alt, sitemap, hreflang), optional Core Web Vitals. $5 per 1,000 pages; failed pages are free.
+SEO audit tool and site audit crawler with a live AI crawler check for GPTBot and ClaudeBot, plus llms.txt. Technical and on-page SEO for JavaScript sites, 0-100 scores, fix hints, duplicate titles, broken links, H1, meta, alt, sitemap, hreflang and optional Core Web Vitals. $5/1,000 pages.
 
 - Apify Store: [https://apify.com/tidytools/seo-audit-crawler](https://apify.com/tidytools/seo-audit-crawler)
 - Actor ID: `tidytools/seo-audit-crawler` (`V1FNXB9GeyVft8LTH`)

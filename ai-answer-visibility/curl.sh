@@ -1,5 +1,5 @@
 #!/usr/bin/env sh
-# AI Visibility Tracker - Gemini Brand Mentions & Citations: run the Actor, wait for it (up to 300 s) and print the dataset items as JSON.
+# AI Visibility Tracker & Brand Mention Monitor | GPT + Claude: run the Actor, wait for it (up to 300 s) and print the dataset items as JSON.
 # Store page: https://apify.com/tidytools/ai-answer-visibility
 # Usage: export APIFY_TOKEN=your_token && sh curl.sh
 # maxTotalChargeUsd is a cost cap: the run stops charging at this amount.

@@ -1,6 +1,6 @@
 # Website Classifier & Text Classifier - Industry & Sentiment
 
-AI website categorization and text classification for URLs, domains or texts: industry with B2B/B2C and NAICS/SIC, page type, topic, IAB, sentiment or custom labels, each with a reason. Quick got 41 of 50 test sites' industry right vs 17 for a DIY Workers AI flow. Quick $3, Standard $4 per 1,000.
+AI website categorization and text classification for URLs, domains or texts: B2B/B2C industry, NAICS/SIC, page type, topic, IAB category, sentiment or custom labels, with reasons. Quick got 41 of 50 test sites' industry right vs 17 for a DIY Workers AI flow. Quick $3, Standard $4 per 1,000.
 
 - Apify Store: [https://apify.com/tidytools/ai-page-classifier](https://apify.com/tidytools/ai-page-classifier)
 - Actor ID: `tidytools/ai-page-classifier` (`6XEMjr8sYaAARYqyi`)

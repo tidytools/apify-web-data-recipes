@@ -18,7 +18,6 @@ curl -sS -X POST "https://api.apify.com/v2/acts/tidytools~website-lists/run-sync
   ],
   "maxRank": 100000,
   "skipTopRank": 10000,
-  "maxResults": 10,
-  "maxSitesToScan": 300
+  "maxResults": 10
 }
 JSON

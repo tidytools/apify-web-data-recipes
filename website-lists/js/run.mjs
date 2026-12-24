@@ -18,8 +18,7 @@ const input = {
     ],
     "maxRank": 100000,
     "skipTopRank": 10000,
-    "maxResults": 10,
-    "maxSitesToScan": 300
+    "maxResults": 10
 };
 
 const token = process.env.APIFY_TOKEN;

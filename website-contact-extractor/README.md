@@ -1,6 +1,6 @@
 # Website Email Extractor for Google Maps Leads & Domain Lists
 
-Email scraper for domain lists, company names, PDFs or a Google Maps dataset: extract emails from websites, best email (MX checked), phones, socials. Shared-inbox candidates on 25 of 30 readable test sites vs 17 with regex. $2 per 1,000 sites with a contact; nothing found free. Does not scrape Maps.
+Email scraper and contact details scraper for domains, companies, PDFs, Google Maps data: extract emails from websites (best one MX checked), phones, socials. Shared-inbox candidates on 25 of 30 readable test sites vs 17 with regex. $2/1,000 sites with a contact, or pay only for sites with an email.
 
 - Apify Store: [https://apify.com/tidytools/website-contact-extractor](https://apify.com/tidytools/website-contact-extractor)
 - Actor ID: `tidytools/website-contact-extractor` (`kFhBWk7SCYTakF6Fn`)
@@ -8,7 +8,7 @@ Email scraper for domain lists, company names, PDFs or a Google Maps dataset: ex
 
 ## Use case
 
-**Turn a list of company websites or Google Maps leads into a contact sheet: the best email (MX checked), phone numbers and social profiles for each business, with the page each one came from.**
+**Extract emails from websites and turn the results into a contact sheet with the best email (MX checked), phone numbers, social profiles and source pages for each business.**
 Paste domains, company names, PDF links or a Maps dataset ID and export CSV, Excel or JSON; no API key or login. $2 per 1,000 websites where a contact is found, no start fee; websites with nothing found are free.
 
 ## Price (pay per event, Apify Free plan)

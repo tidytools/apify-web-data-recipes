@@ -1,4 +1,4 @@
-"""Career Page Jobs Scraper - Greenhouse, Lever, Workday & ATS: run the Actor on Apify and print the results.
+"""ATS Jobs Scraper - Career Page Jobs, Greenhouse, Lever, Workday: run the Actor on Apify and print the results.
 
 Store page: https://apify.com/tidytools/ats-career-site-jobs
 Setup:      pip install apify-client

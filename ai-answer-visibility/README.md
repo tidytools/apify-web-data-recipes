@@ -1,6 +1,6 @@
-# AI Visibility Tracker - Gemini Brand Mentions & Citations
+# AI Visibility Tracker & Brand Mention Monitor | GPT + Claude
 
-Ask live AI engines your buyer questions: brand mentions, mention order vs competitors and cited URLs, with a GEO fix plan link. Gemini is available; Perplexity needs its API key. $0.12 per successful query; failed queries free.
+Track AI answer visibility, brand mentions, competitors and cited URLs in official API answers. OpenAI and Claude cost $0.06 per saved cited answer. Gemini defaults to $0.12 per success. Failures are free.
 
 - Apify Store: [https://apify.com/tidytools/ai-answer-visibility](https://apify.com/tidytools/ai-answer-visibility)
 - Actor ID: `tidytools/ai-answer-visibility` (`BedxKIqujmhiwJ4vg`)
@@ -8,12 +8,13 @@ Ask live AI engines your buyer questions: brand mentions, mention order vs compe
 
 ## Use case
 
-**Weekly tracking:** Reuse a monitor name in an Apify Schedule to compare AI answer mentions and mention order week by week. Monitoring uses the existing $0.12 per successful answer event; no extra event or price change.
+Schedule the same monitor weekly to compare brand mentions and order per engine. Monitoring adds no extra fee.
 
 ## Price (pay per event, Apify Free plan)
 
 | Event | Price per 1,000 |
 |---|---|
+| Cited GPT or Claude answer | $60.00 |
 | Successful AI engine query | $120.00 |
 
 Paid plans get the same or lower prices. See the Store page for what is and is not charged.

@@ -1,6 +1,6 @@
 # Job Search API - Greenhouse, Lever, Ashby & Workday Jobs Index
 
-Search 1.4M+ live jobs from 54,000+ company career boards (Greenhouse, Lever, Ashby, Workday, Workable, Personio and 10 more ATSs) in one query, refreshed daily. Posted vs first-seen dates, reposts, duplicates, hiring companies. $1.50/1,000 jobs.
+Search jobs across 15 ATSs including Greenhouse, Lever, Ashby and Workday. Daily crawl schedule. By default, only boards successfully read in the last 7 days qualify. Include older boards with includeStale. $1.50/1,000 jobs.
 
 - Apify Store: [https://apify.com/tidytools/ats-job-search](https://apify.com/tidytools/ats-job-search)
 - Actor ID: `tidytools/ats-job-search` (`AdBiuPJ3lCiwM0a8M`)
@@ -8,7 +8,7 @@ Search 1.4M+ live jobs from 54,000+ company career boards (Greenhouse, Lever, As
 
 ## Use case
 
-It searches **one index of live job postings from company career boards** — Greenhouse, Lever, Ashby, Workday, Workable, Recruitee, Personio, Teamtailor, BambooHR and 7 more applicant tracking systems — and returns the matching jobs in seconds. No company list needed: ask for "data engineer, remote, posted in the last 7 days" and get every matching job across all indexed employers.
+It searches **one index of live job postings from company career boards** — Greenhouse, Lever, Ashby, Workday, Workable, Recruitee, Personio, Teamtailor, BambooHR and 6 more applicant tracking systems — and returns the matching jobs in seconds. No company list needed: ask for "data engineer, remote, posted in the last 7 days" and get every matching job across all indexed employers.
 
 ## Price (pay per event, Apify Free plan)
 

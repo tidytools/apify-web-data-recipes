@@ -33,8 +33,7 @@ This is the Actor's prefilled example input. All other fields have defaults; the
   ],
   "maxRank": 100000,
   "skipTopRank": 10000,
-  "maxResults": 10,
-  "maxSitesToScan": 300
+  "maxResults": 10
 }
 ```
 

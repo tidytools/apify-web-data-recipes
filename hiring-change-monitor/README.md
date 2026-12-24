@@ -1,6 +1,6 @@
 # Hiring Change Monitor - New Jobs and Job Categories
 
-Track company hiring changes across 21 ATSs. First run creates a free baseline; scheduled runs return and charge only new job postings, with newly seen job categories marked.
+Track company hiring changes across 20 ATSs. First run creates a free baseline; scheduled runs return and charge only new job postings, with newly seen job categories marked.
 
 - Apify Store: [https://apify.com/tidytools/hiring-change-monitor](https://apify.com/tidytools/hiring-change-monitor)
 - Actor ID: `tidytools/hiring-change-monitor` (`WqKiLlXxp6gv6btxa`)
